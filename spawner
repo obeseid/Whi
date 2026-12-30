@@ -1,4 +1,4 @@
--- MockInventoryTester (heheeee)
+-- MockInventoryTester (pooo)
 -- Drop this inside StarterPlayerScripts (or run it as a Plugin script).
 -- It injects fake horse items directly into InventoryMenu using the same
 -- AddOrUpdateItem / RemoveItem API that the live server uses, so the real
@@ -128,7 +128,7 @@ local PRESETS = {
 -- Press "Mass Spawn" in the GUI to inject every entry in this table at once.
 
 local MASS_SPAWN_PRESETS = {
-{
+	{
 	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "blessed", tailColour = "blessed", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
