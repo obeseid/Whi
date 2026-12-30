@@ -1,4 +1,4 @@
--- MockInventoryTester (pooo)
+-- MockInventoryTester (heheeee)
 -- Drop this inside StarterPlayerScripts (or run it as a Plugin script).
 -- It injects fake horse items directly into InventoryMenu using the same
 -- AddOrUpdateItem / RemoveItem API that the live server uses, so the real
@@ -129,1181 +129,1181 @@ local PRESETS = {
 
 local MASS_SPAWN_PRESETS = {
 {
-	id = 392, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "blessed", tailColour = "blessed", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "iceyBlue", tailColour = "iceyBlue", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "iceyWhite", tailColour = "iceyWhite", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "iceyPink", tailColour = "iceyPink", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "iceyBlack", tailColour = "iceyBlack", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "winterStreaks", tailColour = "winterStreaks", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "flowery", tailColour = "flowery", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "pearlyGreen", tailColour = "pearlyGreen", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "leafy", tailColour = "leafy", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "pearly", tailColour = "pearly", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "pastelStreaks", tailColour = "pastelStreaks", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "leathery", tailColour = "leathery", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "royalStreaks", tailColour = "royalStreaks", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "cowPrint", tailColour = "cowPrint", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "pearlyPink", tailColour = "pearlyPink", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "clearQuartz", tailColour = "clearQuartz", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "zebraStripes", tailColour = "zebraStripes", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "dustyFade", tailColour = "dustyFade", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "limestone", tailColour = "limestone", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "sandstone", tailColour = "sandstone", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "ruby", tailColour = "ruby", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "pearlyRed", tailColour = "pearlyRed", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "iceyGreen", tailColour = "iceyGreen", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "glacierGreen", tailColour = "glacierGreen", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "glacierPink", tailColour = "glacierPink", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "glacierBlue", tailColour = "glacierBlue", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "snowyGlacierFade", tailColour = "snowyGlacierFade", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "pinkCowPrint", tailColour = "pinkCowPrint", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "diamond", tailColour = "diamond", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "sapphire", tailColour = "sapphire", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "pearlyOrange", tailColour = "pearlyOrange", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "sunriseStreaks", tailColour = "sunriseStreaks", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "amethyst", tailColour = "amethyst", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "topaz", tailColour = "topaz", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "jaguarSpots", tailColour = "jaguarSpots", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "mossy", tailColour = "mossy", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "tigerStripes", tailColour = "tigerStripes", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "emerald", tailColour = "emerald", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "deepSpace", tailColour = "deepSpace", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "neonBlue", tailColour = "neonBlue", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "neonPurple", tailColour = "neonPurple", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "moonstone", tailColour = "moonstone", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "pearlyBlue", tailColour = "pearlyBlue", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "volcanicOrange", tailColour = "volcanicOrange", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "pearlyBlack", tailColour = "pearlyBlack", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "crackedLavaFade", tailColour = "crackedLavaFade", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 392, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 392, name = "", pId = 1, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "strawberryShortcake", maneColour = "volcanicBlack", tailColour = "volcanicBlack", maneStyle = "longBubbleBraidsStrawberriesQH2", tailStyle = "longBubbleBraidsStrawberriesQH2" },
 },
 {
-	id = 370, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "blessed", tailColour = "blessed", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "iceyBlue", tailColour = "iceyBlue", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "iceyWhite", tailColour = "iceyWhite", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "iceyPink", tailColour = "iceyPink", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "iceyBlack", tailColour = "iceyBlack", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "winterStreaks", tailColour = "winterStreaks", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "flowery", tailColour = "flowery", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "pearlyGreen", tailColour = "pearlyGreen", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "leafy", tailColour = "leafy", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "pearly", tailColour = "pearly", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "pastelStreaks", tailColour = "pastelStreaks", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "leathery", tailColour = "leathery", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "royalStreaks", tailColour = "royalStreaks", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "cowPrint", tailColour = "cowPrint", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "pearlyPink", tailColour = "pearlyPink", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "clearQuartz", tailColour = "clearQuartz", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "zebraStripes", tailColour = "zebraStripes", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "dustyFade", tailColour = "dustyFade", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "limestone", tailColour = "limestone", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "sandstone", tailColour = "sandstone", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "ruby", tailColour = "ruby", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "pearlyRed", tailColour = "pearlyRed", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "iceyGreen", tailColour = "iceyGreen", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "glacierGreen", tailColour = "glacierGreen", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "glacierPink", tailColour = "glacierPink", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "glacierBlue", tailColour = "glacierBlue", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "snowyGlacierFade", tailColour = "snowyGlacierFade", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "pinkCowPrint", tailColour = "pinkCowPrint", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "diamond", tailColour = "diamond", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "sapphire", tailColour = "sapphire", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "pearlyOrange", tailColour = "pearlyOrange", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "sunriseStreaks", tailColour = "sunriseStreaks", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "amethyst", tailColour = "amethyst", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "topaz", tailColour = "topaz", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "jaguarSpots", tailColour = "jaguarSpots", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "mossy", tailColour = "mossy", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "tigerStripes", tailColour = "tigerStripes", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "emerald", tailColour = "emerald", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "deepSpace", tailColour = "deepSpace", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "neonBlue", tailColour = "neonBlue", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "neonPurple", tailColour = "neonPurple", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "moonstone", tailColour = "moonstone", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "pearlyBlue", tailColour = "pearlyBlue", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "volcanicOrange", tailColour = "volcanicOrange", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "pearlyBlack", tailColour = "pearlyBlack", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "crackedLavaFade", tailColour = "crackedLavaFade", maneStyle = "longQH2", tailStyle = "longQH2" },
 },
 {
-	id = 370, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 370, name = "", pId = 2, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "mummy", maneColour = "volcanicBlack", tailColour = "volcanicBlack", maneStyle = "longQH2", tailStyle = "longQH2" },
 }, {
-	id = 233, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "blessed", tailColour = "blessed", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "iceyBlue", tailColour = "iceyBlue", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "iceyWhite", tailColour = "iceyWhite", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "iceyPink", tailColour = "iceyPink", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "iceyBlack", tailColour = "iceyBlack", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "winterStreaks", tailColour = "winterStreaks", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "flowery", tailColour = "flowery", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "pearlyGreen", tailColour = "pearlyGreen", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "leafy", tailColour = "leafy", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "pearly", tailColour = "pearly", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "pastelStreaks", tailColour = "pastelStreaks", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "leathery", tailColour = "leathery", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "royalStreaks", tailColour = "royalStreaks", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "cowPrint", tailColour = "cowPrint", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "pearlyPink", tailColour = "pearlyPink", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "clearQuartz", tailColour = "clearQuartz", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "zebraStripes", tailColour = "zebraStripes", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "dustyFade", tailColour = "dustyFade", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "limestone", tailColour = "limestone", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "sandstone", tailColour = "sandstone", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "ruby", tailColour = "ruby", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "pearlyRed", tailColour = "pearlyRed", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "iceyGreen", tailColour = "iceyGreen", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "glacierGreen", tailColour = "glacierGreen", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "glacierPink", tailColour = "glacierPink", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "glacierBlue", tailColour = "glacierBlue", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "snowyGlacierFade", tailColour = "snowyGlacierFade", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "pinkCowPrint", tailColour = "pinkCowPrint", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "diamond", tailColour = "diamond", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "sapphire", tailColour = "sapphire", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "pearlyOrange", tailColour = "pearlyOrange", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "sunriseStreaks", tailColour = "sunriseStreaks", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "amethyst", tailColour = "amethyst", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "topaz", tailColour = "topaz", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "jaguarSpots", tailColour = "jaguarSpots", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "mossy", tailColour = "mossy", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "tigerStripes", tailColour = "tigerStripes", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "emerald", tailColour = "emerald", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "deepSpace", tailColour = "deepSpace", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "neonBlue", tailColour = "neonBlue", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "neonPurple", tailColour = "neonPurple", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "moonstone", tailColour = "moonstone", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "pearlyBlue", tailColour = "pearlyBlue", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "volcanicOrange", tailColour = "volcanicOrange", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "pearlyBlack", tailColour = "pearlyBlack", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "crackedLavaFade", tailColour = "crackedLavaFade", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 233, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 233, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "winterConstellation", maneColour = "volcanicBlack", tailColour = "volcanicBlack", maneStyle = "starryCrystalFjord", tailStyle = "starryCrystalFjord" },
 },
 {
-	id = 317, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "blessed", tailColour = "blessed", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "iceyBlue", tailColour = "iceyBlue", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "iceyWhite", tailColour = "iceyWhite", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "iceyPink", tailColour = "iceyPink", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "iceyBlack", tailColour = "iceyBlack", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "winterStreaks", tailColour = "winterStreaks", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "flowery", tailColour = "flowery", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "pearlyGreen", tailColour = "pearlyGreen", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "leafy", tailColour = "leafy", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "pearly", tailColour = "pearly", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "pastelStreaks", tailColour = "pastelStreaks", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "leathery", tailColour = "leathery", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "royalStreaks", tailColour = "royalStreaks", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "cowPrint", tailColour = "cowPrint", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "pearlyPink", tailColour = "pearlyPink", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "clearQuartz", tailColour = "clearQuartz", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "zebraStripes", tailColour = "zebraStripes", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "dustyFade", tailColour = "dustyFade", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "limestone", tailColour = "limestone", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "sandstone", tailColour = "sandstone", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "ruby", tailColour = "ruby", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "pearlyRed", tailColour = "pearlyRed", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "iceyGreen", tailColour = "iceyGreen", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "glacierGreen", tailColour = "glacierGreen", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "glacierPink", tailColour = "glacierPink", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "glacierBlue", tailColour = "glacierBlue", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "snowyGlacierFade", tailColour = "snowyGlacierFade", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "pinkCowPrint", tailColour = "pinkCowPrint", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "diamond", tailColour = "diamond", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "sapphire", tailColour = "sapphire", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "pearlyOrange", tailColour = "pearlyOrange", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "sunriseStreaks", tailColour = "sunriseStreaks", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "amethyst", tailColour = "amethyst", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "topaz", tailColour = "topaz", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "jaguarSpots", tailColour = "jaguarSpots", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "mossy", tailColour = "mossy", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "tigerStripes", tailColour = "tigerStripes", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "emerald", tailColour = "emerald", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "deepSpace", tailColour = "deepSpace", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "neonBlue", tailColour = "neonBlue", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "neonPurple", tailColour = "neonPurple", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "moonstone", tailColour = "moonstone", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "pearlyBlue", tailColour = "pearlyBlue", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "volcanicOrange", tailColour = "volcanicOrange", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "pearlyBlack", tailColour = "pearlyBlack", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "crackedLavaFade", tailColour = "crackedLavaFade", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 317, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "cinnamonSwirl", maneColour = "volcanicBlack", tailColour = "volcanicBlack", maneStyle = "longMustang", tailStyle = "longMustang" },
 },
 {
-	id = 1217, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "blessed", tailColour = "blessed", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "iceyBlue", tailColour = "iceyBlue", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "iceyWhite", tailColour = "iceyWhite", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "iceyPink", tailColour = "iceyPink", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "iceyBlack", tailColour = "iceyBlack", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "winterStreaks", tailColour = "winterStreaks", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "flowery", tailColour = "flowery", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "pearlyGreen", tailColour = "pearlyGreen", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "leafy", tailColour = "leafy", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "pearly", tailColour = "pearly", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "pastelStreaks", tailColour = "pastelStreaks", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "leathery", tailColour = "leathery", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "royalStreaks", tailColour = "royalStreaks", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "cowPrint", tailColour = "cowPrint", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "pearlyPink", tailColour = "pearlyPink", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "clearQuartz", tailColour = "clearQuartz", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "zebraStripes", tailColour = "zebraStripes", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "dustyFade", tailColour = "dustyFade", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "limestone", tailColour = "limestone", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "sandstone", tailColour = "sandstone", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "ruby", tailColour = "ruby", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "pearlyRed", tailColour = "pearlyRed", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "iceyGreen", tailColour = "iceyGreen", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "glacierGreen", tailColour = "glacierGreen", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "glacierPink", tailColour = "glacierPink", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "glacierBlue", tailColour = "glacierBlue", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "snowyGlacierFade", tailColour = "snowyGlacierFade", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "pinkCowPrint", tailColour = "pinkCowPrint", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "diamond", tailColour = "diamond", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "sapphire", tailColour = "sapphire", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "pearlyOrange", tailColour = "pearlyOrange", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "sunriseStreaks", tailColour = "sunriseStreaks", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "amethyst", tailColour = "amethyst", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "topaz", tailColour = "topaz", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "jaguarSpots", tailColour = "jaguarSpots", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "mossy", tailColour = "mossy", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "tigerStripes", tailColour = "tigerStripes", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "emerald", tailColour = "emerald", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "deepSpace", tailColour = "deepSpace", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "neonBlue", tailColour = "neonBlue", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "neonPurple", tailColour = "neonPurple", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "moonstone", tailColour = "moonstone", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "pearlyBlue", tailColour = "pearlyBlue", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 1, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "volcanicOrange", tailColour = "volcanicOrange", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "pearlyBlack", tailColour = "pearlyBlack", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "crackedLavaFade", tailColour = "crackedLavaFade", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 1217, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 1217, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = { colour = "pinataDonkey", maneColour = "volcanicBlack", tailColour = "volcanicBlack", maneStyle = "shortShaggyDonkey", tailStyle = "standardDonkey" },
 },
 {
-	id = 951, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 951, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "redVelvetZebra",
@@ -1314,7 +1314,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 951, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 951, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "redVelvetZebra",
@@ -1325,7 +1325,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 951, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 951, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "redVelvetZebra",
@@ -1336,7 +1336,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 951, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 951, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "redVelvetZebra",
@@ -1347,7 +1347,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 951, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 951, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "redVelvetZebra",
@@ -1358,7 +1358,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 951, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 951, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "redVelvetZebra",
@@ -1369,7 +1369,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 951, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 951, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "redVelvetZebra",
@@ -1380,7 +1380,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 951, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 951, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "redVelvetZebra",
@@ -1391,7 +1391,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 273, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 273, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "greyWolf",
@@ -1402,7 +1402,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 273, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
+	id = 273, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "greyWolf",
@@ -1413,7 +1413,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 273, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 273, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "greyWolf",
@@ -1424,7 +1424,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 273, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 273, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "greyWolf",
@@ -1435,7 +1435,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 273, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 273, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "greyWolf",
@@ -1446,7 +1446,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 273, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 273, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "greyWolf",
@@ -1457,7 +1457,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 273, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 273, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "greyWolf",
@@ -1468,7 +1468,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 273, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 273, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "greyWolf",
@@ -1479,7 +1479,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 640, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 640, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "kelpie",
@@ -1490,7 +1490,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 640, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
+	id = 640, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "kelpie",
@@ -1501,7 +1501,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 640, name = nil, pId = 2, gId = 1, height = 0.6, purity = 0.7,
+	id = 640, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "kelpie",
@@ -1512,7 +1512,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 640, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 640, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "kelpie",
@@ -1523,7 +1523,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 640, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 640, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "kelpie",
@@ -1534,7 +1534,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 640, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 640, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "kelpie",
@@ -1545,7 +1545,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 640, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 640, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "kelpie",
@@ -1556,7 +1556,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 640, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 640, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "kelpie",
@@ -1567,7 +1567,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 4, gId = 1, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1578,7 +1578,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1589,7 +1589,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1600,7 +1600,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1611,7 +1611,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1622,7 +1622,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1633,7 +1633,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 3, gId = 1, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1644,7 +1644,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1655,7 +1655,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 7, gId = 1, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1666,7 +1666,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1677,7 +1677,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 5, gId = 1, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1688,7 +1688,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 6, gId = 1, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1699,7 +1699,7 @@ local MASS_SPAWN_PRESETS = {
 	},
 },
 {
-	id = 561, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
+	id = 561, name = "", pId = 3, gId = 2, height = 0.6, purity = 0.7,
 	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
 	variants = {
 		colour = "fadingBlackFriesian2",
@@ -1707,242 +1707,7 @@ local MASS_SPAWN_PRESETS = {
 		tailColour = "jaguarSpots",
 		maneStyle = "longFriesian2",
 		tailStyle = "longFriesian2"
-},
-{
-	id = 317, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "blessed", tailColour = "blessed", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "iceyBlue", tailColour = "iceyBlue", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "iceyWhite", tailColour = "iceyWhite", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "iceyPink", tailColour = "iceyPink", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "iceyBlack", tailColour = "iceyBlack", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "winterStreaks", tailColour = "winterStreaks", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "flowery", tailColour = "flowery", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "pearlyGreen", tailColour = "pearlyGreen", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "leafy", tailColour = "leafy", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "pearly", tailColour = "pearly", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "pastelStreaks", tailColour = "pastelStreaks", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "leathery", tailColour = "leathery", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "royalStreaks", tailColour = "royalStreaks", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "cowPrint", tailColour = "cowPrint", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "pearlyPink", tailColour = "pearlyPink", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "clearQuartz", tailColour = "clearQuartz", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "zebraStripes", tailColour = "zebraStripes", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 7, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "dustyFade", tailColour = "dustyFade", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "limestone", tailColour = "limestone", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "sandstone", tailColour = "sandstone", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "ruby", tailColour = "ruby", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "pearlyRed", tailColour = "pearlyRed", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "iceyGreen", tailColour = "iceyGreen", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "glacierGreen", tailColour = "glacierGreen", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "glacierPink", tailColour = "glacierPink", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "glacierBlue", tailColour = "glacierBlue", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "snowyGlacierFade", tailColour = "snowyGlacierFade", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "pinkCowPrint", tailColour = "pinkCowPrint", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "diamond", tailColour = "diamond", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "sapphire", tailColour = "sapphire", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "pearlyOrange", tailColour = "pearlyOrange", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "sunriseStreaks", tailColour = "sunriseStreaks", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 5, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "amethyst", tailColour = "amethyst", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "topaz", tailColour = "topaz", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "jaguarSpots", tailColour = "jaguarSpots", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "mossy", tailColour = "mossy", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "tigerStripes", tailColour = "tigerStripes", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "emerald", tailColour = "emerald", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "deepSpace", tailColour = "deepSpace", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "neonBlue", tailColour = "neonBlue", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "neonPurple", tailColour = "neonPurple", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 3, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "moonstone", tailColour = "moonstone", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 6, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "pearlyBlue", tailColour = "pearlyBlue", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 2, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "volcanicOrange", tailColour = "volcanicOrange", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "pearlyBlack", tailColour = "pearlyBlack", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 4, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "crackedLavaFade", tailColour = "crackedLavaFade", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
-{
-	id = 317, name = nil, pId = 1, gId = 2, height = 0.6, purity = 0.7,
-	stats = { speed = 0.8, agility = 0.7, strength = 0.6, stamina = 0.75, jump = 0.5 },
-	variants = { colour = "merryBluePintaloosa", maneColour = "volcanicBlack", tailColour = "volcanicBlack", maneStyle = "longMustang", tailStyle = "longMustang" },
-},
+	},
 },
 }
 -- ── Defaults used for any field not supplied by a preset ─────────────────────
